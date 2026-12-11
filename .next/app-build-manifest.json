@@ -12,62 +12,60 @@
       "static/css/app/page.css",
       "static/chunks/app/page.js"
     ],
-    "/expertise/layout": [
+    "/Careers/layout": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/layout.js"
+      "static/chunks/app/Careers/layout.js"
     ],
-    "/expertise/EngineeringAndRD/page": [
+    "/Careers/Jobs/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/expertise/EngineeringAndRD/page.css",
-      "static/chunks/app/expertise/EngineeringAndRD/page.js"
+      "static/chunks/app/Careers/Jobs/page.js"
     ],
-    "/expertise/Digitization/page": [
+    "/hr/login/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/Digitization/page.js"
+      "static/chunks/app/hr/login/page.js"
     ],
-    "/expertise/Manufacturing/page": [
+    "/api/hr/login/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/Manufacturing/page.js"
+      "static/chunks/app/api/hr/login/route.js"
     ],
-    "/expertise/Mes/page": [
+    "/hr/dashboard/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/Mes/page.js"
+      "static/chunks/app/hr/dashboard/page.js"
     ],
-    "/expertise/Erp/page": [
+    "/api/hr/applications/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/Erp/page.js"
+      "static/chunks/app/api/hr/applications/route.js"
     ],
-    "/expertise/Software/page": [
+    "/hr/application/[id]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/expertise/Software/page.js"
+      "static/chunks/app/hr/application/[id]/page.js"
     ],
-    "/innovation/layout": [
+    "/api/hr/application/[id]/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/innovation/layout.js"
+      "static/chunks/app/api/hr/application/[id]/route.js"
     ],
-    "/innovation/ecm/page": [
+    "/api/hr/logout/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/innovation/ecm/page.js"
+      "static/chunks/app/api/hr/logout/route.js"
     ],
-    "/products/layout": [
+    "/Careers/Jobs/Apply/[jobId]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/products/layout.js"
+      "static/chunks/app/Careers/Jobs/Apply/[jobId]/page.js"
     ],
-    "/products/weed-cutter/page": [
+    "/api/apply/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/products/weed-cutter/page.css",
-      "static/chunks/app/products/weed-cutter/page.js"
+      "static/chunks/app/api/apply/route.js"
     ],
     "/_not-found/page": [
       "static/chunks/webpack.js",

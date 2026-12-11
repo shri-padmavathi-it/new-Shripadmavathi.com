@@ -127,6 +127,16 @@ export default function Navbar() {
         },
       ],
     },
+    {
+      label: "Careers",
+      dropdown: [
+        {
+          name: "Jobs",
+          path: "/Careers/Jobs", // Internal link
+          description: "",
+        },
+      ],
+    },
   ];
 
   return (
