@@ -1,12 +1,1 @@
-{
-  "/api/hr/applications/route": "app/api/hr/applications/route.js",
-  "/_not-found/page": "app/_not-found/page.js",
-  "/api/hr/logout/route": "app/api/hr/logout/route.js",
-  "/api/hr/login/route": "app/api/hr/login/route.js",
-  "/api/hr/application/[id]/route": "app/api/hr/application/[id]/route.js",
-  "/hr/login/page": "app/hr/login/page.js",
-  "/hr/dashboard/page": "app/hr/dashboard/page.js",
-  "/hr/application/[id]/page": "app/hr/application/[id]/page.js",
-  "/Careers/Jobs/page": "app/Careers/Jobs/page.js",
-  "/Careers/Jobs/Apply/[jobId]/page": "app/Careers/Jobs/Apply/[jobId]/page.js"
-}
+{}
