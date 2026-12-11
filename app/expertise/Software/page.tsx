@@ -423,7 +423,7 @@ const ProductDevelopmentPage: React.FC = () => {
             Ready to Transform Your Product Development?
           </h2>
           <p className="text-xl mb-8 max-w-2xl mx-auto">
-            Let's discuss how our solutions can accelerate your time-to-market
+            Let&apos;s discuss how our solutions can accelerate your time-to-market
             and reduce development costs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -188,7 +188,7 @@ const DigitizationTransformationPage: React.FC = () => {
                 Driving Digital Transformation in Manufacturing
               </h2>
               <p className="text-gray-700 text-lg leading-relaxed mb-6">
-                Today's global digital economy is defined by continuous change
+                Today&apos;s global digital economy is defined by continuous change
                 and progress. To keep up and manage technology-driven change and
                 evolving business transformation roadmaps, manufacturers need a
                 partner who understands the latest innovation and how to
@@ -327,7 +327,7 @@ const DigitizationTransformationPage: React.FC = () => {
             Ready to Transform Your Business?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Let's work together to accelerate your digital revolution and
+            Let&apos;s work together to accelerate your digital revolution and
             achieve product excellence
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

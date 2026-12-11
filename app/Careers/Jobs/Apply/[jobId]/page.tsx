@@ -536,20 +536,21 @@ export default function JobsPage() {
                   style={{ minWidth: 160 }}
                 />
               </div>
-              {[
-
-                { label: "Current Designation", key: "currentDesignation", placeholder: "Your current job title" },
-                { label: "Technical Skill", key: "technicalSkill", placeholder: "Key skills / tools" },
-                { label: "Area of Interest", key: "areaOfInterest", placeholder: "" },
-                { label: "Expected Salary (LPA)", key: "expectedSalary", placeholder: "e.g. 9.0" },
-              ].map(({ label, key, placeholder }) => (
+              {(
+                [
+                  { label: "Current Designation", key: "currentDesignation", placeholder: "Your current job title" },
+                  { label: "Technical Skill", key: "technicalSkill", placeholder: "Key skills / tools" },
+                  { label: "Area of Interest", key: "areaOfInterest", placeholder: "" },
+                  { label: "Expected Salary (LPA)", key: "expectedSalary", placeholder: "e.g. 9.0" },
+                ] as const
+              ).map(({ label, key, placeholder }) => (
                 <div key={key}>
                   <label className="block text-xs font-medium text-gray-500 mb-1.5">{label}</label>
                   <input
                     className={inp}
                     placeholder={placeholder}
                     required
-                    value={(formData as Record<string, string>)[key]}
+                    value={formData[key]}
                     onChange={(e) => setFormData((p) => ({ ...p, [key]: e.target.value }))}
                   />
                 </div>

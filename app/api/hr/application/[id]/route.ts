@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import mysql from "mysql2/promise";
+import mysql, { RowDataPacket } from "mysql2/promise";
 
 const pool = mysql.createPool({
   host: "localhost",
@@ -29,17 +29,17 @@ export async function GET(req: NextRequest, { params }: RouteContext) {
 
     const conn = await pool.getConnection();
 
-    const [app]: any = await conn.execute(
+    const [app] = await conn.execute<RowDataPacket[]>(
       `SELECT * FROM applications WHERE id = ?`,
       [id]
     );
 
-    const [edu]: any = await conn.execute(
+    const [edu] = await conn.execute<RowDataPacket[]>(
       `SELECT * FROM education WHERE application_id = ?`,
       [id]
     );
 
-    const [work]: any = await conn.execute(
+    const [work] = await conn.execute<RowDataPacket[]>(
       `SELECT * FROM work_history WHERE application_id = ?`,
       [id]
     );

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import mysql from "mysql2/promise";
+import mysql, { ResultSetHeader, RowDataPacket } from "mysql2/promise";
 
 const pool = mysql.createPool({
   host: "localhost",
@@ -25,10 +25,10 @@ export async function POST(req: NextRequest) {
 
     const conn = await pool.getConnection();
 
-        const [existing]: any = await conn.execute(
-  `SELECT id FROM applications WHERE email_address = ? LIMIT 1`,
-  [emailAddress]
-);
+    const [existing] = await conn.execute<RowDataPacket[]>(
+      `SELECT id FROM applications WHERE email_address = ? LIMIT 1`,
+      [emailAddress]
+    );
 
 if (existing.length > 0) {
   conn.release();
@@ -39,7 +39,7 @@ if (existing.length > 0) {
 }
 
     // ── Insert main application ──────────────────────────
-    const [result]: any = await conn.execute(
+    const [result] = await conn.execute<ResultSetHeader>(
       `INSERT INTO applications (
         date, full_name, mobile_number, current_address,
         email_address, how_did_you_hear, total_experience,

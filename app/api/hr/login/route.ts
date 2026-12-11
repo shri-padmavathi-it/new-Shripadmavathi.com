@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import mysql from "mysql2/promise";
+import mysql, { RowDataPacket } from "mysql2/promise";
 
 const pool = mysql.createPool({
   host: "localhost",
@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
     const { username, password } = await req.json();
 
     const conn = await pool.getConnection();
-    const [rows]: any = await conn.execute(
+    const [rows] = await conn.execute<RowDataPacket[]>(
       `SELECT * FROM hr_users WHERE username = ? AND password = ? LIMIT 1`,
       [username, password]
     );

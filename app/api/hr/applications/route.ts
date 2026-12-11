@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import mysql from "mysql2/promise";
+import mysql, { RowDataPacket } from "mysql2/promise";
 
 const pool = mysql.createPool({
   host: "localhost",
@@ -18,11 +18,11 @@ export async function GET(req: NextRequest) {
 
   try {
     const conn = await pool.getConnection();
-const [rows]: any = await conn.execute(
-  `SELECT id, full_name, email_address, mobile_number, area_of_interest,
-          software_skill, expected_salary, total_experience, submitted_at
-   FROM applications ORDER BY submitted_at DESC`
-);
+    const [rows] = await conn.execute<RowDataPacket[]>(
+      `SELECT id, full_name, email_address, mobile_number, area_of_interest,
+              software_skill, expected_salary, total_experience, submitted_at
+       FROM applications ORDER BY submitted_at DESC`
+    );
     conn.release();
 
     return NextResponse.json({ success: true, data: rows });

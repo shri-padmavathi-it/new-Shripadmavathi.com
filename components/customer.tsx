@@ -149,7 +149,7 @@ export default function OurCustomers() {
             </h1>
             <div className="h-1 w-24 bg-orange-500 mx-auto mb-8"></div>
             <p className="text-gray-700 text-center text-lg max-w-3xl mx-auto">
-              We're proud to partner with industry leaders across multiple
+              We&apos;re proud to partner with industry leaders across multiple
               sectors, providing innovative solutions and exceptional service.
             </p>
           </motion.div>

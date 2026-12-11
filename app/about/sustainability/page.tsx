@@ -82,10 +82,10 @@ const SustainabilityPage = () => {
               We are building a sustainable future
             </p>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              We engineer because we're committed to creating a greener planet.
+              We engineer because we&apos;re committed to creating a greener planet.
               Through innovative product design and the adoption of leading
               digital transformation technologies, we are working to solve
-              humanity's biggest challenge and meet the expectations of all our
+              humanity&apos;s biggest challenge and meet the expectations of all our
               stakeholders, including our customers and communities.
             </p>
           </div>

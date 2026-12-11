@@ -255,7 +255,7 @@ const ProcessAutomationPage: React.FC = () => {
               Benefits of Process Automation
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From managers' perspectives, the key benefits of an automated
+              From managers&apos; perspectives, the key benefits of an automated
               manufacturing system are enhancing productivity and reducing costs
             </p>
           </div>
